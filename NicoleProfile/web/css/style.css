@@ -1,0 +1,157 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #FFBCCD, #FFF5F7);
+    margin: 0;
+    padding: 40px;
+    color: #573744;
+}
+
+.container {
+    max-width: 850px;
+    margin: auto;
+    background: #fff;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 6px 20px rgba(169,87,115,.15);
+    border: 1px solid #F7DCE5;
+}
+
+h1 {
+    text-align: center;
+    color: #A95773;
+}
+
+p {
+    color: #986879;
+    line-height: 1.6;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+    color: #754052;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    margin-top: 6px;
+    box-sizing: border-box;
+    border: 1px solid #F2C8D5;
+    border-radius: 8px;
+    background: #FFF8FA;
+    color: #573744;
+    font-family: Arial, sans-serif;
+}
+
+input:focus, textarea:focus {
+    outline: none;
+    border-color: #D9829B;
+    box-shadow: 0 0 0 3px rgba(255,188,205,.35);
+}
+
+textarea {
+    height: 100px;
+    resize: vertical;
+}
+
+button, .button {
+    display: inline-block;
+    padding: 12px 18px;
+    margin-top: 20px;
+    background: #A95773;
+    color: #fff;
+    border: 0;
+    border-radius: 8px;
+    text-decoration: none;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover, .button:hover {
+    background: #85415B;
+}
+
+.actions {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.profile-item {
+    padding: 14px;
+    margin-bottom: 12px;
+    background: #FFF8FA;
+    border: 1px solid #F2C8D5;
+    border-radius: 8px;
+}
+
+.label {
+    font-weight: bold;
+    color: #A95773;
+}
+
+.value {
+    margin-top: 6px;
+    color: #573744;
+    overflow-wrap: anywhere;
+    white-space: pre-wrap;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    background: #fff;
+}
+
+th, td {
+    padding: 12px;
+    border: 1px solid #F2C8D5;
+    text-align: left;
+    vertical-align: top;
+}
+
+th {
+    background: #FCE6ED;
+    color: #754052;
+}
+
+tr:nth-child(even) {
+    background: #FFF8FA;
+}
+
+.notice {
+    padding: 14px;
+    background: #FFF1F3;
+    border: 1px solid #E9A9BB;
+    border-radius: 8px;
+    color: #85415B;
+}
+
+/* Responsive layout */
+@media (max-width: 600px) {
+    body {
+        padding: 15px;
+    }
+
+    .container {
+        padding: 20px;
+    }
+
+    table {
+        display: block;
+        overflow-x: auto;
+    }
+
+    .actions .button {
+        margin: 8px 4px;
+    }
+}
+
+/* Better button and input interaction */
+button:focus, .button:focus {
+    outline: 2px solid #D9829B;
+    outline-offset: 3px;
+}
